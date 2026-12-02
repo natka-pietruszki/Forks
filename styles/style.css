@@ -1,0 +1,79 @@
+/** general styles **/
+
+ul {
+  list-style: none;
+  padding: 0px;
+  margin: 0px;
+}
+
+a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: currentColor;
+}
+
+nav {
+  display: grid;
+  grid-template-columns: 2fr 9fr 1fr;
+  column-gap: 0px;
+  align-items: start;
+}
+
+header {
+  position: sticky;
+  top: 0px;
+  z-index: 1;
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.tile {
+  margin: 0;
+  position: relative;
+  align-self: start;
+}
+
+.tile__caption {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  color: white;
+}
+
+.tile__caption--dark {
+  color: black;
+}
+
+
+/** utilities **/
+
+.navbar {
+  background-color: aqua;
+  padding: 12px;
+}
+
+.img1 {
+  grid-column: 1 / span 9;
+}
+
+.img2 {
+  grid-column: 1 / span 12;
+}
+
+.img3 {
+  grid-column: 1 / span 4;
+}
+
+.img4 {
+  grid-column: 5 / span 8;
+}
+
+/** sitewide **/
